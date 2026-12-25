@@ -1,0 +1,30 @@
+{
+  "version": "0.1",
+  "synthetic_only": true,
+  "fixture_seed": 52301,
+  "candles": 360,
+  "paths_per_forecast": 1000,
+  "displayed_paths_per_forecast": 12,
+  "horizon_minutes": 15,
+  "forecasts": 340,
+  "resolved_forecasts": 325,
+  "roundtrips": 8,
+  "states": [
+    "confirmation",
+    "exit/invalidation",
+    "hypothesis",
+    "observe",
+    "review",
+    "simulated entry"
+  ],
+  "fixture_sha256": "6aa029677c3988f753675e08e121f19fb38ee404c161656e930c2d4519a136ea",
+  "source_sha256": {
+    "data.py": "ff2b39290dbc1c379e2597dd6f5e618b83409c11cefea3734588c6df0321e196",
+    "forecast.py": "2be78050ba00611351ee7ef1d0ab5d881d46af140a763ea1d62faf3b25efad19",
+    "engine.py": "b57ed45327edfd670cf39856525ebff40aa93f7ea6b0586804ebbf662b14c5de",
+    "replay.py": "8487bcd1b935872eb8bd85c1125a32bbb4ae21f4ea1b2d8ab5fde31d1909a904",
+    "web/index.html": "cdb98bafb333952e1996ab9a421c95068ec0de8817f5f05832f7d558ae6d9c71",
+    "web/app.js": "4894e59870c61d7951415d18414d59eff9e4f6b2fba757cb8c4d00986c7b0cd7",
+    "web/styles.css": "03da7da0d6ebba333c04c9eb179cbf9393bbffe5fef4009024f65eaa6812a7a0"
+  }
+}

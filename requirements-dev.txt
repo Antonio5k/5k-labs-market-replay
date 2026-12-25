@@ -1,0 +1,4 @@
+-r requirements.txt
+pytest>=7.4,<9
+Pillow>=9.4,<12
+websocket-client>=0.58,<2

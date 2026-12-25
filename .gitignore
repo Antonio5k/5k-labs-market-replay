@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+.browser-profile*/
+sessions/
+runs/
+.env
+.env.*
+*.pem
+*.key
+*.ipynb
+.DS_Store
+Thumbs.db

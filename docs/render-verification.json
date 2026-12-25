@@ -1,0 +1,52 @@
+{
+  "status": "PASS",
+  "checks": [
+    "Browser-only file launch without backend",
+    "Step, adjustable speed, play/pause and reset verified",
+    "Uncut standard fixture recorded from cursor30 through360; every candle retained in MP4",
+    "390px and320px layouts without horizontal overflow",
+    "MP4 decoded in Chrome, 1440x1000, silent recording"
+  ],
+  "fixture_seed": 52301,
+  "recorded_cursor_range": [
+    30,
+    360
+  ],
+  "recorded_every_candle": true,
+  "recorded_states": [
+    "confirmation",
+    "exit/invalidation",
+    "hypothesis",
+    "observe",
+    "review",
+    "simulated entry"
+  ],
+  "browser_frames": 331,
+  "gif_frames": 111,
+  "video": {
+    "width": 1440,
+    "height": 1000,
+    "duration": 274.7303,
+    "audioBytes": 0,
+    "audioTracks": 0
+  },
+  "video_mime": "video/mp4;codecs=avc1.42001E",
+  "javascript_errors": 0,
+  "external_resource_requests": [],
+  "synthetic_only": true,
+  "capture_type": "Actual headless Chrome desktop viewport; screenshot frames encoded without annotations; no OS desktop/personal chrome captured",
+  "public_media": [
+    "desktop-hero.png",
+    "desktop-replay.gif",
+    "desktop-walkthrough.mp4",
+    "mobile.png"
+  ],
+  "gif_playback_seconds": 13.32,
+  "gif_timing": "Uniform 120ms/frame, every third captured candle; MP4 retains all331 frames",
+  "gif_dimensions": [
+    720,
+    500
+  ],
+  "gif_bytes": 9202271,
+  "gif_optimization": "Uniform sampling retained; resized from actual capture and palette compressed, no overlays or outcome selection"
+}
